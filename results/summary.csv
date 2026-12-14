@@ -1,0 +1,4 @@
+,Recall@1,Recall@3,MRR
+TF-IDF,0.261,0.435,0.378
+Embeddings,0.87,0.957,0.92
+Hybrid,0.652,0.913,0.798

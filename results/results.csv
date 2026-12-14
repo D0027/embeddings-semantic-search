@@ -1,0 +1,24 @@
+query_id,group,query,expected_doc,rank_tfidf,rank_embeddings,rank_hybrid
+q01,paraphrase,how do I change the bank card I pay with,d01,2,1,2
+q02,paraphrase,I was charged two times this month,d03,4,1,1
+q03,paraphrase,when will my order get to me,d09,40,6,7
+q04,paraphrase,my parcel says delivered but it is not here,d13,2,1,2
+q05,paraphrase,can I get my money back for something I don't want,d17,40,1,1
+q06,paraphrase,I can't remember my login secret,d23,2,1,1
+q07,paraphrase,add an extra security step when signing in,d24,2,1,1
+q08,paraphrase,someone hacked into my profile,d27,40,1,2
+q09,paraphrase,close my account forever and erase my information,d26,6,1,1
+q10,paraphrase,does it work without wifi,d31,40,1,1
+q11,paraphrase,the application shuts down by itself,d32,40,1,1
+q12,paraphrase,how big can a file I upload be,d34,40,1,1
+q13,paraphrase,hook this up to my own software,d35,40,1,2
+q14,paraphrase,is there a cheaper plan for learners,d07,1,2,1
+q15,paraphrase,what browsers can I use,d33,40,1,1
+q16,paraphrase,how do I stop paying,d06,40,1,2
+q17,paraphrase,I got shoes in the wrong size,d22,1,1,1
+q18,paraphrase,what if my card payment doesn't go through,d08,40,1,5
+q19,paraphrase,get a PDF receipt,d04,1,1,1
+q20,paraphrase,talk to a human at night,d40,40,2,2
+q21,keyword,reset password,d23,1,1,1
+q22,keyword,two-factor authentication,d24,1,1,1
+q23,keyword,express shipping,d10,1,1,1
